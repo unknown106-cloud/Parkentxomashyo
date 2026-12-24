@@ -4,17 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Parkent xomashyo qabul — PET plastik va karton</title>
-<meta name="claude:search" content="Parkent tumanida PET plastik va karton xomashyosini yig'ish platformasi. Do'kon, restoran, to'yxona va yig'uvchilar ariza qoldiradi, dispetcher bog'lanadi; rahbariyat uchun admin panel. Yashil-oq toza dizayn, o'zbek tilida. Chiqindi qabul qilish, recycling sayti.">
 <style>
 :root{--g:#1f7a3d;--g2:#15602f;--gl:#e8f5ec;--bg:#f6faf6;--ink:#17261c;--mut:#5c6e62;--line:#dbe7de;--warn:#b4531a;--err:#b3261e;color-scheme:light}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:var(--g2)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
-</head>
-<body>
-<style>
 header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
 .bar{max-width:980px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--g2);text-decoration:none;font-size:17px}
@@ -30,20 +24,12 @@ h2{font-size:22px;margin:0 0 12px}
 .btn:hover{background:var(--g2)}.btn:disabled{opacity:.6;cursor:wait}
 .btn.sec{background:#fff;color:var(--g2);border:1px solid var(--g)}
 .btn.sm{padding:8px 14px;font-size:14px}
-</style>
-<header><div class="bar">
-  <a class="logo" href="#bosh"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#1f7a3d"/><path d="M16 7l4 7h-3l3 5h-4l-3-5h3zM9 20l4-3 1 3-3 5-3-1zM23 20l-1 5-4 0 2-3z" fill="#fff" opacity=".0"/><path d="M11 17a5 5 0 0 1 8-4l1.5-1.5V16H15l1.6-1.6A2.7 2.7 0 0 0 13.3 17M21 15a5 5 0 0 1-8 4l-1.5 1.5V16H17l-1.6 1.6A2.7 2.7 0 0 0 18.7 15" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Parkent Xomashyo</a>
-  <nav id="nav">
-    <a href="#bosh" data-v="bosh">Bosh sahifa</a>
-    <a href="#topshirish" data-v="topshirish">Topshirish</a>
-    <a href="#narxlar" data-v="narxlar">Narxlar</a>
-  </nav>
-</div></header>
-
-<main>
-<!-- BOSH SAHIFA -->
-<section class="view" id="v-bosh">
-<style>
+input[type=text],input[type=tel],input[type=number],input[type=password],select,textarea{width:100%;padding:12px;border:1px solid #b9cdbe;border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--g);outline-offset:1px}
+.err{color:var(--err);font-size:14px;min-height:1.2em}
+.ok{background:var(--gl);border:1px solid var(--g);border-radius:14px;padding:22px;max-width:620px}
+.pv{max-width:180px;max-height:140px;border-radius:10px;border:1px solid var(--line);display:none;margin-top:6px}
+.note{background:#fff7ec;border:1px solid #f0d3ae;color:#6b3d0e;border-radius:10px;padding:10px 12px;font-size:14px}
 .hero{background:linear-gradient(135deg,#e8f5ec,#fff);border:1px solid var(--line);border-radius:18px;padding:28px 22px}
 .hero p{font-size:18px;color:#2c4234;max-width:640px;margin:0 0 20px}
 .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0}
@@ -56,7 +42,45 @@ h2{font-size:22px;margin:0 0 12px}
 .step{counter-increment:s}.step::before{content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--gl);color:var(--g2);font-weight:700;margin-bottom:8px}
 .who{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
 .who li{background:var(--gl);color:var(--g2);padding:6px 12px;border-radius:99px;font-size:14px;font-weight:500}
+.form{display:grid;gap:14px;max-width:620px}
+label.f{display:grid;gap:5px;font-weight:600;font-size:15px}
+label.f small{font-weight:400;color:var(--mut)}
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.price b{display:block;font-size:30px;color:var(--g2);margin:6px 0}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 16px}
+.tabs button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 14px;font:500 15px inherit;font-family:inherit;cursor:pointer}
+.tabs button.on{background:var(--g);color:#fff;border-color:var(--g)}
+.app{display:grid;gap:8px;margin-bottom:12px}
+.app .top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:flex-start}
+.badge{font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--gl);color:var(--g2)}
+.badge.yangi{background:#fff1d6;color:#8a5a00}.badge.bekor{background:#fde5e3;color:var(--err)}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:4px 16px;font-size:15px}
+.kv span{color:var(--mut);font-size:13px;display:block}
+.thumb{width:110px;height:84px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:end}
+.row label{display:grid;gap:3px;font-size:13px;color:var(--mut)}
+.row select,.row input{padding:8px;width:auto;min-width:130px}
+.sum{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}.sum div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-size:14px}.sum b{font-size:20px;color:var(--g2);display:block}
+.set{display:grid;gap:12px;max-width:460px}
+.toast{color:var(--g2);font-weight:600;min-height:1.4em}
+.gate{max-width:360px;display:grid;gap:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+</head>
+<body>
+
+<header><div class="bar">
+  <a class="logo" href="#bosh"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#1f7a3d"/><path d="M11 17a5 5 0 0 1 8-4l1.5-1.5V16H15l1.6-1.6A2.7 2.7 0 0 0 13.3 17M21 15a5 5 0 0 1-8 4l-1.5 1.5V16H17l-1.6 1.6A2.7 2.7 0 0 0 18.7 15" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Parkent Xomashyo</a>
+  <nav id="nav">
+    <a href="#bosh" data-v="bosh">Bosh sahifa</a>
+    <a href="#topshirish" data-v="topshirish">Topshirish</a>
+    <a href="#narxlar" data-v="narxlar">Narxlar</a>
+  </nav>
+</div></header>
+
+<main>
+<!-- BOSH SAHIFA -->
+<section class="view" id="v-bosh">
   <div class="hero">
     <h1>Parkent tumanida PET plastik va karton qabul qilish</h1>
     <p>Parkent tumanida PET plastik yoki karton bor bo'lsa — ariza qoldiring, dispetcher ko'rib chiqib siz bilan bog'lanadi.</p>
@@ -82,20 +106,6 @@ h2{font-size:22px;margin:0 0 12px}
 
 <!-- TOPSHIRISH -->
 <section class="view" id="v-topshirish">
-<style>
-.form{display:grid;gap:14px;max-width:620px}
-label.f{display:grid;gap:5px;font-weight:600;font-size:15px}
-label.f small{font-weight:400;color:var(--mut)}
-input[type=text],input[type=tel],input[type=number],select,textarea{width:100%;padding:12px;border:1px solid #b9cdbe;border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--g);outline-offset:1px}
-.radios{display:flex;gap:10px;flex-wrap:wrap}
-.radios label{flex:1;min-width:130px;border:1px solid #b9cdbe;border-radius:10px;padding:12px;display:flex;gap:8px;align-items:center;cursor:pointer;background:#fff;font-weight:500}
-.radios label:has(input:checked){border-color:var(--g);background:var(--gl)}
-.err{color:var(--err);font-size:14px;min-height:1.2em}
-.ok{background:var(--gl);border:1px solid var(--g);border-radius:14px;padding:22px;max-width:620px}
-.pv{max-width:180px;max-height:140px;border-radius:10px;border:1px solid var(--line);display:none;margin-top:6px}
-.note{background:#fff7ec;border:1px solid #f0d3ae;color:#6b3d0e;border-radius:10px;padding:10px 12px;font-size:14px}
-</style>
   <h1 style="font-size:28px">Xomashyo topshirish</h1>
   <div id="formWrap">
     <div id="dbNote" class="note" style="display:none;margin-bottom:12px"></div>
@@ -129,10 +139,6 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--g);outline-offse
 
 <!-- NARXLAR -->
 <section class="view" id="v-narxlar">
-<style>
-.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
-.price b{display:block;font-size:30px;color:var(--g2);margin:6px 0}
-</style>
   <h1 style="font-size:28px">Sotib olish narxlari</h1>
   <div class="prices" id="prices"></div>
   <p style="color:var(--mut)">Narxlar o'zgarib turadi. Minimal qabul hajmi — 30 kg.</p>
@@ -140,26 +146,14 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--g);outline-offse
 
 <!-- ADMIN -->
 <section class="view" id="v-admin">
-<style>
-.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 16px}
-.tabs button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 14px;font:500 15px inherit;font-family:inherit;cursor:pointer}
-.tabs button.on{background:var(--g);color:#fff;border-color:var(--g)}
-.app{display:grid;gap:8px;margin-bottom:12px}
-.app .top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:flex-start}
-.badge{font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--gl);color:var(--g2)}
-.badge.yangi{background:#fff1d6;color:#8a5a00}.badge.bekor{background:#fde5e3;color:var(--err)}
-.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:4px 16px;font-size:15px}
-.kv span{color:var(--mut);font-size:13px;display:block}
-.thumb{width:110px;height:84px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
-.row{display:flex;gap:8px;flex-wrap:wrap;align-items:end}
-.row label{display:grid;gap:3px;font-size:13px;color:var(--mut)}
-.row select,.row input{padding:8px;width:auto;min-width:130px}
-.sum{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}.sum div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-size:14px}.sum b{font-size:20px;color:var(--g2);display:block}
-.set{display:grid;gap:12px;max-width:460px}
-.toast{color:var(--g2);font-weight:600;min-height:1.4em}
-</style>
   <h1 style="font-size:28px">Rahbariyat paneli</h1>
-  <div id="adminGate" class="card">Yuklanmoqda…</div>
+  <div id="adminGate" class="card">
+    <div class="gate">
+      <label class="f">Parol<input type="password" id="pw" placeholder="Parolni kiriting" autocomplete="current-password"></label>
+      <div class="err" id="pwErr" role="alert"></div>
+      <div><button class="btn" id="pwBtn" type="button">Kirish</button></div>
+    </div>
+  </div>
   <div id="adminBody" style="display:none">
     <div class="tabs" id="tabs">
       <button data-t="arizalar" class="on">Arizalar</button><button data-t="narx">Narxlar</button><button data-t="raqam">Bosh sahifa raqamlari</button><button data-t="aloqa">Aloqa</button>
@@ -178,25 +172,49 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--g);outline-offse
 
 <script>
 (function(){
+  "use strict";
+
+  /* ======================================================
+     SHU YERGA Google Apps Script "Web app" URL manzilini qo'ying
+     (Code.gs faylidagi ko'rsatmalarga qarang)
+     ====================================================== */
+  var API_URL = "https://script.google.com/macros/s/AKfycbxifNqvUEk_mZbx3L_cNubJ-tcy87_Dye-mAYt08YVwY4YJGucRNMhSi9aa7PE50qTI/exec";
+
   var $=function(i){return document.getElementById(i)};
-  var db=null,assets=null,dbReady=false,settings={prices:{},stats:{},contact:{}};
   var STATUS={yangi:"Yangi",boglanildi:"Bog'lanildi",qabul:"Qabul qilindi",bekor:"Bekor qilindi"};
+  var settings={prices:{},stats:{},contact:{}};
+  var adminPassword=null,apps=[],filter="hammasi",q="";
+
   function el(tag,attrs,kids){var e=document.createElement(tag);for(var k in (attrs||{})){if(k==="text")e.textContent=attrs[k];else if(k==="class")e.className=attrs[k];else e.setAttribute(k,attrs[k])}(kids||[]).forEach(function(c){e.appendChild(typeof c==="string"?document.createTextNode(c):c)});return e}
   function fmt(n){return Number(n||0).toLocaleString("ru-RU").replace(/\u00a0/g," ")}
   function safeUrl(u){return /^https:\/\//i.test(u||"")?u:null}
 
+  function apiGet(params){
+    var qs=Object.keys(params||{}).map(function(k){return encodeURIComponent(k)+"="+encodeURIComponent(params[k])}).join("&");
+    return fetch(API_URL+"?"+qs).then(function(r){return r.json()});
+  }
+  function apiPost(body){
+    // Content-Type ataylab qo'yilmaydi: shunda brauzer uni "text/plain" deb
+    // yuboradi va Google Apps Script tomonga CORS preflight so'rovi (OPTIONS)
+    // ketmaydi — aks holda Apps Script buni qo'llamagani uchun so'rov barbod bo'ladi.
+    return fetch(API_URL,{method:"POST",body:JSON.stringify(body)}).then(function(r){return r.json()});
+  }
+
+  if(!API_URL||API_URL.indexOf("SHU_YERGA")===0){
+    console.warn("Diqqat: index.html faylida API_URL hali sozlanmagan. Code.gs ko'rsatmalariga qarang.");
+  }
+
   /* ---------- routing ---------- */
-  var adminStarted=false;
   function route(){
     var h=(location.hash||"#bosh").slice(1);if(!$("v-"+h))h="bosh";
     document.querySelectorAll(".view").forEach(function(v){v.classList.toggle("on",v.id==="v-"+h)});
     document.querySelectorAll("#nav a").forEach(function(a){a.classList.toggle("on",a.dataset.v===h)});
-    if(h==="admin")startAdmin();
     window.scrollTo(0,0);
   }
   addEventListener("hashchange",route);
+  route();
 
-  /* ---------- settings (prices, stats, contact) ---------- */
+  /* ---------- ommaviy ma'lumotlar (narxlar, statistika) ---------- */
   function renderPublic(){
     var s=settings.stats||{},items=[["kg","kg qabul qilingan"],["count","bajarilgan ariza"],["partners","hamkor obyekt"]];
     var box=$("stats");box.textContent="";
@@ -207,30 +225,28 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--g);outline-offse
       pb.appendChild(el("div",{class:"card price"},[el("span",{text:it[1],style:"font-weight:600"}),el("b",{text:has?fmt(v)+" so'm / kg":"Kelishuv asosida"}),el("span",{text:has?"Joriy sotib olish narxi":"Narx dispetcher bilan kelishiladi",style:"color:#5c6e62;font-size:14px"})]));
     });
   }
+  function loadPublic(){
+    if(!API_URL||API_URL.indexOf("SHU_YERGA")===0)return;
+    apiGet({action:"public"}).then(function(res){
+      if(res&&res.ok){settings=res.data;renderPublic()}
+    }).catch(function(){
+      $("dbNote").style.display="block";
+      $("dbNote").textContent="Serverga ulanib bo'lmadi. Internetni tekshiring yoki birozdan so'ng qayta urinib ko'ring.";
+    });
+  }
+  loadPublic();
   renderPublic();
 
-  function initDb(){
-    claude.use("db").then(function(d){
-      db=d;if(!db){$("dbNote").style.display="block";$("dbNote").textContent="Hozircha ma'lumotlar bazasiga ulanilmagan: ariza yuborish ishlamaydi. Sahifani yangilab ko'ring yoki tizimga kiring.";return}
-      dbReady=true;
-      ["prices","stats","contact"].forEach(function(k){
-        db.doc("settings/"+k).onSnapshot(function(s){settings[k]=s.exists?s.data():{};renderPublic();if(adminOn)fillSettings()},function(){});
-      });
-    }).catch(function(){});
-    claude.use("assets").then(function(a){assets=a}).catch(function(){});
-  }
-  initDb();
-
-  /* ---------- form ---------- */
-  var photoFile=null;
+  /* ---------- ariza formasi ---------- */
+  var photoFile=null,photoBase64=null;
   $("f-photo").addEventListener("change",function(e){
     photoFile=e.target.files&&e.target.files[0]||null;var pv=$("pv");
-    if(photoFile){pv.src=URL.createObjectURL(photoFile);pv.style.display="block"}else pv.style.display="none";
+    if(photoFile){pv.src=URL.createObjectURL(photoFile);pv.style.display="block"}else{pv.style.display="none";photoBase64=null}
   });
   function shrink(file){
     return new Promise(function(res,rej){
       var img=new Image(),url=URL.createObjectURL(file);
-      img.onload=function(){var m=1280,r=Math.min(1,m/Math.max(img.width,img.height)),c=document.createElement("canvas");c.width=Math.round(img.width*r);c.height=Math.round(img.height*r);c.getContext("2d").drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(url);c.toBlob(function(b){b?res(b):rej(new Error("rasm"))},"image/jpeg",.82)};
+      img.onload=function(){var m=1280,r=Math.min(1,m/Math.max(img.width,img.height)),c=document.createElement("canvas");c.width=Math.round(img.width*r);c.height=Math.round(img.height*r);c.getContext("2d").drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(url);res(c.toDataURL("image/jpeg",.8))};
       img.onerror=function(){rej(new Error("Rasmni o'qib bo'lmadi"))};img.src=url;
     });
   }
@@ -261,54 +277,58 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--g);outline-offse
     if(!phone)return err.textContent="Telefon raqamni to'g'ri kiriting (masalan, +998 90 123 45 67).";
     if(!$("f-ok").checked)return err.textContent="Davom etish uchun ma'lumotlardan foydalanishga rozilik belgilang.";
     if(Number($("f-q").value)!==qa)return err.textContent="Tekshiruv javobi noto'g'ri. Qayta hisoblab ko'ring.";
-    if(!dbReady||!db)return err.textContent="Tizim hozir ulanmagan. Birozdan so'ng qayta urinib ko'ring.";
-    if(photoFile&&!assets)return err.textContent="Rasm yuklash hozir mavjud emas. Rasmsiz yuboring yoki keyinroq urinib ko'ring.";
+    if(!API_URL||API_URL.indexOf("SHU_YERGA")===0)return err.textContent="Tizim hali sozlanmagan (API_URL). Sayt egasiga xabar bering.";
     var btn=$("send");btn.disabled=true;btn.textContent="Yuborilmoqda…";
-    var up=photoFile?shrink(photoFile).then(function(b){return assets.upload(b)}):Promise.resolve(null);
-    up.then(function(up){
-      var id="a"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
-      var item={id:id,desc:desc,photo:up?up.id:null,address:addr,location:loc,phone:phone,createdAt:Date.now()};
-      return claude.use("user").then(function(u){if(!u)throw new Error("Tizimga kirilmagan");return u.id()}).then(function(uid){
-        var ref=db.doc("applications/"+uid);
-        return ref.get().then(function(s){var items=s.exists&&Array.isArray(s.data().items)?s.data().items.slice():[];if(items.length>=20)throw new Error("Bir hisobdan juda ko'p ariza yuborildi");items.push(item);return ref.set({items:items})});
-      });
-    }).then(function(){
+    var up=photoFile?shrink(photoFile):Promise.resolve(null);
+    up.then(function(b64){
+      return apiPost({action:"submit",address:addr,location:loc,desc:desc,phone:phone,photo:b64,photoName:photoFile?photoFile.name:""});
+    }).then(function(res){
+      if(!res||!res.ok)throw new Error(res&&res.error?res.error:"noma'lum xato");
       var c=(settings.contact||{}).phone;
       $("okText").textContent="Dispetcher arizangizni ko'rib chiqib, "+phone+" raqami orqali bog'lanadi."+(c?" Shoshilinch bo'lsa: "+c+".":"");
       $("formWrap").style.display="none";$("okBox").style.display="block";
-      $("form").reset();newQ();try{localStorage.setItem("lastSubmit",String(Date.now()))}catch(_){}photoFile=null;$("pv").style.display="none";
+      $("form").reset();newQ();try{localStorage.setItem("lastSubmit",String(Date.now()))}catch(_){}photoFile=null;photoBase64=null;$("pv").style.display="none";
     }).catch(function(x){err.textContent="Yuborib bo'lmadi: "+((x&&x.message)||"noma'lum xato")+". Qayta urinib ko'ring."})
     .then(function(){btn.disabled=false;btn.textContent="Ariza yuborish"});
   });
   $("again").addEventListener("click",function(){$("okBox").style.display="none";$("formWrap").style.display="block"});
 
-  /* ---------- admin ---------- */
-  var adminOn=false,apps=[],filter="hammasi",unsub=null,q="";
+  /* ---------- admin: parol darvozasi ---------- */
   document.querySelectorAll("#tabs button").forEach(function(b){b.addEventListener("click",function(){
     document.querySelectorAll("#tabs button").forEach(function(x){x.classList.toggle("on",x===b)});
     ["arizalar","narx","raqam","aloqa"].forEach(function(t){$("t-"+t).style.display=t===b.dataset.t?"block":"none"});
   })});
-  function startAdmin(){
-    if(adminStarted)return;
-    if(!db){$("adminGate").textContent="Tizim ulanmoqda… bir ozdan so'ng sahifani yangilang.";setTimeout(function(){if(!adminStarted&&db)startAdmin()},1500);return}
-    adminStarted=true;var done=false;
-    var timer=setTimeout(function(){if(!done){$("adminGate").textContent="Ulanib bo'lmadi. Sahifani yangilab ko'ring.";adminStarted=false}},10000);
-    try{
-      var raw=[],rev={};
-      function merge(){
-        apps=[];raw.forEach(function(it){var r=rev[it.id]||{};apps.push(Object.assign({},it,{status:r.status||"yangi",finalKg:r.finalKg==null?null:r.finalKg}))});
-        apps.sort(function(a,b){return (b.createdAt||0)-(a.createdAt||0)});
-        if(!adminOn){adminOn=true;$("adminGate").style.display="none";$("adminBody").style.display="block";buildSettings()}
+
+  function tryLogin(){
+    var pw=$("pw").value;var btn=$("pwBtn");var e=$("pwErr");e.textContent="";
+    if(!pw){e.textContent="Parolni kiriting.";return}
+    if(!API_URL||API_URL.indexOf("SHU_YERGA")===0){e.textContent="Tizim hali sozlanmagan (API_URL).";return}
+    btn.disabled=true;btn.textContent="Tekshirilmoqda…";
+    apiGet({action:"list",password:pw}).then(function(res){
+      if(res&&res.ok){
+        adminPassword=pw;
+        apps=res.data||[];
+        $("adminGate").style.display="none";
+        $("adminBody").style.display="block";
+        buildSettings();
         renderApps();
+      }else{
+        e.textContent="Parol noto'g'ri.";
       }
-      db.collection("review").onSnapshot(function(snap){rev={};snap.docs.forEach(function(d){rev[d.id]=d.data()});if(adminOn)merge()},function(){});
-      unsub=db.collection("applications").onSnapshot(function(snap){
-        done=true;clearTimeout(timer);raw=[];
-        snap.docs.forEach(function(d){var o=d.data();(o.items||[]).forEach(function(it){raw.push(it)})});
-        merge();
-      },function(){done=true;clearTimeout(timer);adminStarted=false;$("adminGate").textContent="Bu bo'lim faqat rahbariyat uchun. Egasi hisobi bilan kiring."});
-    }catch(x){clearTimeout(timer);adminStarted=false;$("adminGate").textContent="Bu bo'lim faqat rahbariyat uchun."}
+    }).catch(function(){
+      e.textContent="Serverga ulanib bo'lmadi. Internetni tekshiring.";
+    }).then(function(){btn.disabled=false;btn.textContent="Kirish"});
   }
+  $("pwBtn").addEventListener("click",tryLogin);
+  $("pw").addEventListener("keydown",function(e){if(e.key==="Enter")tryLogin()});
+
+  function refreshApps(){
+    if(!adminPassword)return Promise.resolve();
+    return apiGet({action:"list",password:adminPassword}).then(function(res){
+      if(res&&res.ok){apps=res.data||[];renderApps()}
+    });
+  }
+
   function renderApps(){
     var box=$("t-arizalar");box.textContent="";
     var cnt={yangi:0,boglanildi:0,qabul:0,bekor:0},tot=0;
@@ -321,22 +341,24 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--g);outline-offse
     sel.addEventListener("change",function(){filter=sel.value;renderApps()});
     var srch=el("input",{type:"text",id:"srch",placeholder:"Qidirish: telefon, manzil, izoh",value:q,style:"width:auto;min-width:220px;margin:0 8px 14px 8px"});
     srch.addEventListener("input",function(){q=srch.value;renderApps();var n=$("srch");n.focus();n.setSelectionRange(n.value.length,n.value.length)});
+    var refresh=el("button",{class:"btn sec sm",type:"button",text:"Yangilash"});
+    refresh.addEventListener("click",function(){refresh.disabled=true;refreshApps().then(function(){refresh.disabled=false})});
     var csv=el("button",{class:"btn sec sm",type:"button",text:"Excel (CSV) yuklab olish"});
-    csv.addEventListener("click",function(){exportCsv(csv)});
-    var bar=el("div",{style:"display:flex;flex-wrap:wrap;align-items:center"},[sel,srch,csv]);bar.lastChild.style.marginBottom="14px";box.appendChild(bar);
+    csv.addEventListener("click",function(){exportCsv()});
+    var bar=el("div",{style:"display:flex;flex-wrap:wrap;align-items:center"},[sel,srch,refresh,csv]);bar.lastChild.style.marginBottom="14px";box.appendChild(bar);
     var ql=q.trim().toLowerCase();
-    var list=apps.filter(function(a){return (filter==="hammasi"||a.status===filter)&&(!ql||[a.phone,a.address,a.desc,a.name].join(" ").toLowerCase().indexOf(ql)>=0)});
+    var list=apps.filter(function(a){return (filter==="hammasi"||a.status===filter)&&(!ql||[a.phone,a.address,a.desc].join(" ").toLowerCase().indexOf(ql)>=0)});
     if(!list.length){box.appendChild(el("div",{class:"card",text:"Hozircha arizalar yo'q."}));return}
     list.forEach(function(a){
       var d=new Date(a.createdAt||0),when=d.toLocaleDateString("ru-RU")+" "+d.toLocaleTimeString("ru-RU",{hour:"2-digit",minute:"2-digit"});
       var loc=safeUrl(a.location);
       var kv=el("div",{class:"kv"},[]);
       [["Telefon",a.phone],["Lokatsiya (manzil)",a.address]].forEach(function(x){kv.appendChild(el("div",{},[el("span",{text:x[0]}),x[1]||"—"]))});
-      var dsc=el("div",{style:"grid-column:1/-1"},[el("span",{text:"Nima bor"}),a.desc||[a.material,a.kg?a.kg+" kg":""].filter(Boolean).join(", ")||"—"]);kv.appendChild(dsc);
+      var dsc=el("div",{style:"grid-column:1/-1"},[el("span",{text:"Nima bor"}),a.desc||"—"]);kv.appendChild(dsc);
       var locBox=el("div",{},[el("span",{text:"Lokatsiya"})]);
       if(loc)locBox.appendChild(el("a",{href:loc,target:"_blank",rel:"noopener noreferrer",text:"Xaritada ochish"}));else locBox.appendChild(document.createTextNode("—"));
       kv.appendChild(locBox);
-      var photo=a.photo?el("a",{href:"/_blob/"+a.photo,target:"_blank",rel:"noopener"},[el("img",{class:"thumb",src:"/_blob/"+a.photo,alt:"Yuk rasmi"})]):el("span",{text:"Rasm yo'q"});
+      var photo=a.photo?el("a",{href:a.photo,target:"_blank",rel:"noopener"},[el("img",{class:"thumb",src:a.photo,alt:"Yuk rasmi"})]):el("span",{text:"Rasm yo'q"});
       var st=el("select",{},[]);Object.keys(STATUS).forEach(function(k){var o=el("option",{value:k,text:STATUS[k]});if(a.status===k)o.selected=true;st.appendChild(o)});
       var fk=el("input",{type:"number",min:"0",step:"0.1",placeholder:"kg",value:a.finalKg==null?"":String(a.finalKg)});
       var save=el("button",{class:"btn sm",type:"button",text:"Saqlash"});
@@ -344,36 +366,44 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--g);outline-offse
         var v=fk.value===""?null:parseFloat(fk.value);
         if(st.value==="qabul"&&!(v>0)){save.textContent="Yakuniy vaznni kiriting";setTimeout(function(){save.textContent="Saqlash"},2000);return}
         save.disabled=true;
-        db.doc("review/"+a.id).set({status:st.value,finalKg:v,updatedAt:Date.now()}).then(function(){save.textContent="Saqlandi ✓"}).catch(function(){save.textContent="Xato"}).then(function(){save.disabled=false;setTimeout(function(){save.textContent="Saqlash"},1500)});
+        apiPost({action:"updateStatus",password:adminPassword,id:a.id,status:st.value,finalKg:v}).then(function(res){
+          if(res&&res.ok){save.textContent="Saqlandi ✓";a.status=st.value;a.finalKg=v}else{save.textContent="Xato"}
+        }).catch(function(){save.textContent="Xato"}).then(function(){save.disabled=false;setTimeout(function(){save.textContent="Saqlash"},1500)});
       });
       var card=el("div",{class:"card app"},[
-        el("div",{class:"top"},[el("div",{},[el("b",{text:a.phone||a.name||"—"}),el("div",{text:when,style:"color:#5c6e62;font-size:13px"})]),el("span",{class:"badge "+a.status,text:STATUS[a.status]||a.status})]),
+        el("div",{class:"top"},[el("div",{},[el("b",{text:a.phone||"—"}),el("div",{text:when,style:"color:#5c6e62;font-size:13px"})]),el("span",{class:"badge "+a.status,text:STATUS[a.status]||a.status})]),
         el("div",{style:"display:flex;gap:14px;flex-wrap:wrap"},[photo,el("div",{style:"flex:1;min-width:220px"},[kv])]),
         el("div",{class:"row"},[el("label",{},["Holat",st]),el("label",{},["Yakuniy tortilgan vazn (kg)",fk]),save])
       ]);
       box.appendChild(card);
     });
   }
-  function exportCsv(btn){
+
+  function exportCsv(){
     function c(v){v=v==null?"":String(v);return /[",\n;]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v}
     var rows=[["Sana","Telefon","Manzil","Xarita havolasi","Nima bor","Holat","Yakuniy vazn (kg)"]];
     apps.forEach(function(a){rows.push([new Date(a.createdAt||0).toLocaleString("ru-RU"),a.phone,a.address,a.location,a.desc,STATUS[a.status]||a.status,a.finalKg])});
     var txt="\ufeff"+rows.map(function(r){return r.map(c).join(",")}).join("\r\n");
-    claude.use("downloads").then(function(d){
-      if(!d){btn.textContent="Yuklab olish mavjud emas";return}
-      return d.save({filename:"arizalar.csv",data:txt}).then(function(){btn.textContent="Yuklandi ✓"});
-    }).catch(function(){btn.textContent="Yuklab bo'lmadi"}).then(function(){setTimeout(function(){btn.textContent="Excel (CSV) yuklab olish"},2500)});
+    var blob=new Blob([txt],{type:"text/csv;charset=utf-8"});
+    var url=URL.createObjectURL(blob);
+    var a=document.createElement("a");a.href=url;a.download="arizalar.csv";document.body.appendChild(a);a.click();document.body.removeChild(a);
+    setTimeout(function(){URL.revokeObjectURL(url)},2000);
   }
+
   function field(id,label,ph,val){return el("label",{class:"f"},[label,el("input",{type:"number",id:id,min:"0",step:"1",placeholder:ph,value:val==null?"":String(val)})])}
   function buildSettings(){
     var n=$("t-narx");n.textContent="";var ps=el("div",{class:"set"},[el("p",{text:"Bo'sh qoldirsangiz, saytda «Kelishuv asosida» ko'rinadi.",style:"margin:0;color:#5c6e62"}),field("s-pet","PET plastik narxi (so'm / kg)","Kelishuv asosida"),field("s-kar","Karton narxi (so'm / kg)","Kelishuv asosida"),el("button",{class:"btn",type:"button",id:"s-psave",text:"Narxlarni saqlash"}),el("div",{class:"toast",id:"s-ptoast"})]);n.appendChild(ps);
     var r=$("t-raqam");r.textContent="";r.appendChild(el("div",{class:"set"},[el("p",{text:"Bosh sahifadagi ko'rsatkichlar.",style:"margin:0;color:#5c6e62"}),field("s-kg","Qabul qilingan jami (kg)","0"),field("s-cnt","Bajarilgan arizalar soni","0"),field("s-par","Hamkor obyektlar soni","0"),el("button",{class:"btn sec",type:"button",id:"s-auto",text:"Arizalardan hisoblash"}),el("button",{class:"btn",type:"button",id:"s-rsave",text:"Raqamlarni saqlash"}),el("div",{class:"toast",id:"s-rtoast"})]));
     var c=$("t-aloqa");c.textContent="";c.appendChild(el("div",{class:"set"},[el("p",{text:"Ariza yuborilgach mijozga ko'rsatiladigan dispetcher raqami.",style:"margin:0;color:#5c6e62"}),el("label",{class:"f"},["Dispetcher telefoni",el("input",{type:"tel",id:"s-tel",placeholder:"+998 90 123 45 67"})]),el("button",{class:"btn",type:"button",id:"s-csave",text:"Saqlash"}),el("div",{class:"toast",id:"s-ctoast"})]));
-    function num(id){var v=$(id).value;return v===""?null:Number(v)}
-    function put(path,data,toast){db.doc(path).set(data).then(function(){$(toast).textContent="Saqlandi ✓"}).catch(function(){$(toast).textContent="Saqlab bo'lmadi"}).then(function(){setTimeout(function(){$(toast).textContent=""},2500)})}
-    $("s-psave").onclick=function(){put("settings/prices",{pet:num("s-pet"),karton:num("s-kar")},"s-ptoast")};
-    $("s-rsave").onclick=function(){put("settings/stats",{kg:num("s-kg"),count:num("s-cnt"),partners:num("s-par")},"s-rtoast")};
-    $("s-csave").onclick=function(){put("settings/contact",{phone:$("s-tel").value.trim()},"s-ctoast")};
+    function num(id){var v=$(id).value;return v===""?"":Number(v)}
+    function put(obj,toast){
+      apiPost(Object.assign({action:"updateSettings",password:adminPassword},{settings:obj})).then(function(res){
+        if(res&&res.ok){$(toast).textContent="Saqlandi ✓";loadPublic()}else{$(toast).textContent="Saqlab bo'lmadi"}
+      }).catch(function(){$(toast).textContent="Saqlab bo'lmadi"}).then(function(){setTimeout(function(){$(toast).textContent=""},2500)});
+    }
+    $("s-psave").onclick=function(){put({pet_narx:num("s-pet"),karton_narx:num("s-kar")},"s-ptoast")};
+    $("s-rsave").onclick=function(){put({stat_kg:num("s-kg"),stat_count:num("s-cnt"),stat_partners:num("s-par")},"s-rtoast")};
+    $("s-csave").onclick=function(){put({contact_phone:$("s-tel").value.trim()},"s-ctoast")};
     $("s-auto").onclick=function(){var kg=0,cn=0,ph={};apps.forEach(function(a){if(a.status==="qabul"){cn++;if(a.finalKg)kg+=Number(a.finalKg);ph[a.phone]=1}});$("s-kg").value=Math.round(kg*10)/10;$("s-cnt").value=cn;$("s-par").value=Object.keys(ph).length};
     fillSettings();
   }
@@ -382,9 +412,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--g);outline-offse
     var p=settings.prices||{},s=settings.stats||{},c=settings.contact||{};
     set("s-pet",p.pet);set("s-kar",p.karton);set("s-kg",s.kg);set("s-cnt",s.count);set("s-par",s.partners);set("s-tel",c.phone);
   }
-  route();
 })();
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
